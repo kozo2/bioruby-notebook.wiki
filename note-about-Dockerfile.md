@@ -1,3 +1,7 @@
+# requirements
+- iruby requires Ruby version >= 2.1.0.
+- The Ruby version in Ubuntu:14.04 is 2.0.0
+
 # Fails
 kernel does NOT die, but Ruby does NOT work, this Ubuntu is xenial
 ```
