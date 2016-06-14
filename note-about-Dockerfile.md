@@ -3,7 +3,7 @@
 - The Ruby version in Ubuntu:14.04 is 2.0.0
 
 # Fails
-kernel does NOT die, but Ruby does NOT work, this Ubuntu is xenial
+kernel does NOT die, but Ruby does NOT work, this Ubuntu is xenial (==16.04)
 ```
 FROM ubuntu
 RUN apt update; apt install -y git ruby gcc ruby-dev rake make wget python python-dev g++
